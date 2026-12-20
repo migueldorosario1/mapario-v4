@@ -3,8 +3,10 @@ import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 import HeaderLink from './HeaderLink.astro';
 import logoImg from '../assets/logo-icone.png';
 import { Image } from 'astro:assets';
+import CafezinhoGroupBar from './CafezinhoGroupBar.astro';
 ---
 
+<CafezinhoGroupBar current="mapario" />
 <header class="premium-header">
 	<nav class="navbar">
 		<div class="brand">
@@ -19,8 +21,6 @@ import { Image } from 'astro:assets';
 		<div class="nav-links">
 			<a href="/" class="nav-pill active">Início</a>
 			<a href="/about" class="nav-link">Sobre</a>
-			<a href="https://ocafezinho.com" target="_blank" class="nav-link external">O Cafezinho ↗</a>
-			<a href="https://riocarta.com" target="_blank" class="nav-link external">Rio Carta ↗</a>
 			
 			<div class="social-links">
 				<a href="https://x.com" target="_blank" aria-label="X (Twitter)" class="social-icon">
